@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wander with Yang! - Your Smart Tour Companion</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* Custom Variables and Styling */
+        :root {
+            --pink-light: #fff0f7;
+            --pink-medium: #ffb3d9;
+            --pink-dark: #b10071; /* Deep pink/purple */
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(to bottom, var(--pink-light), #fff7fc);
+            min-height: 100vh;
+            color: #333;
+        }
+
+        /* Image Styling */
+        .feature-img {
+            aspect-ratio: 1 / 1;
+            object-fit: cover;
+            width: 100%;
+            height: auto;
+            border-radius: 1rem;
+            box-shadow: 0 10px 20px -5px rgba(177, 0, 113, 0.2);
+            transition: transform 0.3s ease;
+        }
+        
+        /* The important instruction box style */
+        .instruction-box {
+            background-color: #fce7f6; /* Lightest pink background */
+            color: var(--pink-dark); /* Deep pink/purple text */
+            border: 2px dashed var(--pink-dark);
+        }
+    </style>
+</head>
+<body class="selection:bg-pink-300 selection:text-white">
+
+<div class="min-h-screen flex flex-col">
+
+    <!-- NAVIGATION BAR -->
+    <nav class="sticky top-0 z-10 bg-white/95 backdrop-blur-sm shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo & Business Name -->
+                <a href="#" class="flex items-center space-x-3">
+                    <div class="h-10 w-10 bg-pink-500 rounded-full flex items-center justify-center text-white text-xl font-bold border-2 border-pink-700 shadow-lg">Y</div>
+                    <span class="text-2xl font-extrabold text-[var(--pink-dark)] hidden sm:block">Wander With Yang</span>
+                </a>
+
+                <!-- Nav Links -->
+                <div class="flex space-x-4">
+                    <a href="#" class="text-gray-700 hover:text-[var(--pink-dark)] font-semibold transition duration-150 p-2 rounded-lg hover:bg-pink-100">Home</a>
+                    <a href="#features" class="text-gray-700 hover:text-[var(--pink-dark)] font-semibold transition duration-150 p-2 rounded-lg hover:bg-pink-100">Features</a>
+                    <a href="#contact" class="text-gray-700 hover:text-[var(--pink-dark)] font-semibold transition duration-150 p-2 rounded-lg hover:bg-pink-100">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT AREA -->
+    <main class="flex-grow pt-10 pb-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- HEADER / HERO SECTION -->
+            <header class="text-center mb-16 p-6 rounded-3xl bg-white shadow-2xl">
+                <h1 class="text-5xl sm:text-7xl font-extrabold text-[var(--pink-dark)] mb-2 tracking-tight leading-none" style="text-shadow: 2px 2px 8px #ffc3e3;">
+                    Wander With Yang
+                </h1>
+                <p class="text-xl sm:text-2xl font-light text-gray-600 mb-8">
+                    Your Smart Tour Companion — because, who travels unprepared these days?
+                </p>
+
+                <!-- 💥 INSTRUCTION 1: LOGO IMAGE / MASCOT 💥 -->
+                <div class="instruction-box p-4 rounded-xl mb-4 text-center">
+                    <p class="font-extrabold text-xl">
+                
+                <div class="mt-8 max-w-sm mx-auto">
+                    <!-- PLACEHOLDER FOR IMG_5224.jpg (Mascot/Guide) -->
+                    <img src=/Photos/IMG_5214.jpeg class="feature-img w-full h-auto object-cover object-center bg-pink-50 p-4 border-4 border-[var(--pink-medium)] shadow-xl">
+                </div>
+            </header>
+
+            <!-- ABOUT SECTION -->
+            <section id="about" class="mb-16 p-8 bg-white rounded-3xl shadow-xl">
+                <h2 class="text-4xl font-bold text-[var(--pink-dark)] border-b-4 border-[var(--pink-medium)] pb-3 mb-6">
+                    What's the Tea, Bestie?
+                </h2>
+                <div class="text-lg space-y-4">
+                    <p>Hey bestie! You know when you suddenly think, “OMG, let’s ditch our problems and go somewhere?” Well, you've come to the right place.</p>
+                    <p>Wander With Yang is your digital tour guide but *make it sosyal*. Get automatic travel suggestions based on where you're at—whether you're chilling in Mariveles, Bataan, or wherever you've ended up while trying to touch grass.</p>
+                    <p>From secret spots to totally Instagrammable places and the best food, I gotchu. Your next getaway? It's **one tap away**. Let's make some memories!</p>
+                </div>
+            </section>
+
+            <!-- FEATURES / IMAGE GRID SECTION -->
+            <section id="features" class="p-8 bg-white/80 rounded-3xl shadow-xl">
+                <h2 class="text-4xl font-bold text-[var(--pink-dark)] border-b-4 border-[var(--pink-medium)] pb-3 mb-8 text-center">
+                    See How We Wander
+                </h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <!-- Feature Card 1: App Interface (IMG_5220.jpg) -->
+                    <div class="bg-pink-50 p-5 rounded-xl shadow-lg">
+
+                        <img src=/Photos/IMG_5220.png 
+                             alt="App Mockup showing location pins and sunset spot" 
+                             class="feature-img bg-white p-3 shadow-md">
+                        <h3 class="text-xl font-semibold text-[var(--pink-dark)] mt-4 mb-2">Real-time Location Tips</h3>
+                        <p class="text-gray-600">Get instant, personalized recommendations for the area you're exploring, including hidden gems like the Panoypoy Cliffside Sunset.</p>
+                    </div>
+
+                    <!-- Feature Card 2: PH Map Overview (IMG_5226.jpg) -->
+                    <div class="bg-pink-50 p-5 rounded-xl shadow-lg">
+                        <img src=/Photos/IMG_5226.png
+                             alt="Colorful map of the Philippines with travel icons" 
+                             class="feature-img bg-white p-3 shadow-md">
+                        <h3 class="text-xl font-semibold text-[var(--pink-dark)] mt-4 mb-2">Explore the Philippines</h3>
+                        <p class="text-gray-600">Discover colorful destinations across the entire country, from volcanoes in the north to the southern islands, all mapped out for you.</p>
+                    </div>
+
+                    <!-- Feature Card 3: Companion (Reused Mascot) -->
+                    <div class="bg-pink-50 p-5 rounded-xl shadow-lg">
+                        <div class="instruction-box p-3 rounded-lg mb-4 text-center bg-pink-200 border-pink-400">
+                            <p class="font-extrabold text-sm text-pink-700">
+                        
+                        
+                        
+                      
+                        <img src=/Photos/IMG_5224.png
+                             alt="Mascot as a friendly tour guide" 
+                             class="feature-img bg-white p-3 shadow-md">
+                        <h3 class="text-xl font-semibold text-[var(--pink-dark)] mt-4 mb-2">Your Personal Guide</h3>
+                        <p class="text-gray-600">Think of Yang as your most organized and stylish friend, always ready with the next adventure plan and the perfect photo spot.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- FOOTER & CONTACT INFORMATION -->
+    <footer id="contact" class="bg-[var(--pink-medium)] p-8 text-white mt-auto shadow-inner">
+        <div class="max-w-7xl mx-auto text-center">
+            <h3 class="text-2xl font-bold mb-3">Lakwatsa with Yang!</h3>
+            <p class="mb-4">
+                We're always ready to help you plan your next WANDER!
+            </p>
+            
+            <div class="space-y-1 text-sm">
+                <p>📍 Location: Mariveles, Bataan, Philippines</p>
+                <p>📞 Phone: 0915-433-2205</p>
+                <p>📧 Email: <a href="mailto:wanderwithyang@gmail.com" class="underline hover:text-gray-200 transition duration-150">wanderwithyang@gmail.com</a></p>
+            </div>
+
+            <p class="mt-6 pt-4 border-t border-pink-300/50 text-xs opacity-80">
+                © 2025 Wander With Yang — Lakwatsa Energy.              
+                All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+
+</div>
+
+</body>
+</html>

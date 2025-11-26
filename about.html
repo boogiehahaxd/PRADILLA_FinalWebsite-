@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wander with Yang! | About Us</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* Custom Variables and Styling - Matching index.html */
+        :root {
+            --pink-light: #fff0f7;
+            --pink-medium: #ffb3d9;
+            --pink-dark: #b10071; /* Deep pink/purple */
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            /* Using the same background gradient */
+            background: linear-gradient(to bottom, var(--pink-light), #fff7fc);
+            min-height: 100vh;
+            color: #333;
+        }
+        
+        /* Ensures image is responsive and styled consistently */
+        .feature-img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 1rem;
+            box-shadow: 0 10px 20px -5px rgba(177, 0, 113, 0.2);
+        }
+
+        /* The important instruction box style */
+        .instruction-box {
+            background-color: #fce7f6; /* Lightest pink background */
+            color: var(--pink-dark); /* Deep pink/purple text */
+            border: 2px dashed var(--pink-dark);
+        }
+    </style>
+</head>
+<body class="selection:bg-pink-300 selection:text-white">
+
+<div class="min-h-screen flex flex-col">
+
+    <!-- NAVIGATION BAR - Replicated from index.html -->
+    <nav class="sticky top-0 z-10 bg-white/95 backdrop-blur-sm shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo & Business Name -->
+                <a href="index.html" class="flex items-center space-x-3">
+                    <!-- Note: Changed 'W' to 'Y' for consistency with the last prompt's HTML snippet -->
+                    <div class="h-10 w-10 bg-pink-500 rounded-full flex items-center justify-center text-white text-xl font-bold border-2 border-pink-700 shadow-lg">Y</div>
+                    <span class="text-2xl font-extrabold text-[var(--pink-dark)] hidden sm:block">Wander With Yang</span>
+                </a>
+
+                <!-- Nav Links -->
+                <div class="flex space-x-4">
+                    <a href="index.html" class="text-gray-700 hover:text-[var(--pink-dark)] font-semibold transition duration-150 p-2 rounded-lg hover:bg-pink-100">Home</a>
+                    <a href="about.html" class="text-[var(--pink-dark)] font-bold bg-pink-100 transition duration-150 p-2 rounded-lg">About</a>
+                    <a href="#" class="text-gray-700 hover:text-[var(--pink-dark)] font-semibold transition duration-150 p-2 rounded-lg hover:bg-pink-100">Services</a>
+                    <a href="#" class="text-gray-700 hover:text-[var(--pink-dark)] font-semibold transition duration-150 p-2 rounded-lg hover:bg-pink-100">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT AREA -->
+    <main class="flex-grow pt-10 pb-16">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- HEADER / HERO SECTION -->
+            <header class="text-center mb-10 p-6 rounded-3xl bg-white shadow-2xl">
+                <h1 class="text-4xl sm:text-5xl font-extrabold text-[var(--pink-dark)] mb-2 tracking-tight leading-none" style="text-shadow: 1px 1px 6px #ffc3e3;">
+                    About Wander with Yang!
+                </h1>
+                <p class="text-lg sm:text-xl font-light text-gray-600">
+                    Our Mission to Make Every Trip Picture-Perfect!
+                </p>
+            </header>
+
+            <!-- ABOUT CONTENT SECTION -->
+            <section class="p-8 bg-white/90 rounded-3xl shadow-xl space-y-8">
+                
+                <!-- Business Description -->
+                <div>
+                    <h2 class="text-3xl font-bold text-[var(--pink-dark)] border-b-4 border-[var(--pink-medium)] pb-3 mb-4">
+                        Our Story & Business Description
+                    </h2>
+                    <p class="text-lg text-gray-700 mb-4">
+                        Wander With Yang started with a simple idea: travel planning shouldn't feel like homework. We are a digital travel companion designed for the modern adventurer who seeks aesthetic, hassle-free, and trustworthy suggestions on the go. We cut through the noise of generic travel blogs to give you curated, real-time recommendations, making every spontaneous trip feel perfectly planned.
+                    </p>
+                    <p class="text-lg text-gray-700">
+                        Whether you're exploring the historic cliffs of Bataan or looking for the most photogenic café in the city, Yang is your knowledgeable and stylish best friend, ready with visually appealing ideas for destinations, food, and hidden gems based on your precise location. We're here to enrich your travel experience and bring that "Aesthetic Travel Energy" to every journey.
+                    </p>
+                </div>
+
+                <!-- Image Section -->
+                <div class="text-center pt-4">
+                    <img src=/Photos/IMG_5229.png
+                         alt="Wander With Yang Mascot standing on a colorful map of the Philippines" 
+                         class="feature-img w-full max-w-md mx-auto">
+                </div>
+                
+                <!-- Mission -->
+                <div class="pt-4">
+                    <h2 class="text-3xl font-bold text-[var(--pink-dark)] border-b-4 border-[var(--pink-medium)] pb-3 mb-4">
+                        Our Mission
+                    </h2>
+                    <p class="text-xl font-semibold text-pink-700 bg-pink-50 p-4 rounded-lg shadow-inner">
+                        To empower modern travelers by providing personalized, real-time, and aesthetically inspiring travel suggestions, ensuring every journey is seamless, memorable, and effortlessly social-media ready.
+                    </p>
+                </div>
+
+                <!-- Vision -->
+                <div class="pt-4">
+                    <h2 class="text-3xl font-bold text-[var(--pink-dark)] border-b-4 border-[var(--pink-medium)] pb-3 mb-4">
+                        Our Vision
+                    </h2>
+                    <p class="text-xl font-semibold text-pink-700 bg-pink-50 p-4 rounded-lg shadow-inner">
+                        To be the most trusted and essential digital travel guide globally, setting the standard for spontaneous, organized, and culturally rich exploration.
+                    </p>
+                </div>
+
+            </section>
+        </div>
+    </main>
+
+    <!-- FOOTER & CONTACT INFORMATION - Replicated from index.html -->
+    <footer id="contact" class="bg-[var(--pink-medium)] p-8 text-white mt-auto shadow-inner">
+        <div class="max-w-7xl mx-auto text-center">
+            <h3 class="text-2xl font-bold mb-3">Lakwatsa with Yang!</h3>
+            <p class="mb-4">
+                We're always ready to help you plan your next 
+                 WANDER!
+            </p>
+            
+            <div class="space-y-1 text-sm">
+                <p>📍 Location: Mariveles, Bataan, Philippines</p>
+                <p>📞 Phone: 0915-433-2205</p>
+                <p>📧 Email: <a href="mailto:wanderwithyang@gmail.com" class="underline hover:text-gray-200 transition duration-150">wanderwithyang@gmail.com</a></p>
+            </div>
+
+            <p class="mt-6 pt-4 border-t border-pink-300/50 text-xs opacity-80">
+                © 2025 Wander With Yang — Lakwatsa Energy. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+
+</div>
+
+</body>
+</html>
